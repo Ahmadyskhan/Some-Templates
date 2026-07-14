@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acquire Art | Remo Art</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Remo Art</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">The Studio</a></li>
+                <li><a href="gallery.html">Exhibition</a></li>
+                <li><a href="https://instagram.com/remo_art19" target="_blank">Instagram</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container" style="max-width: 800px;">
+        <h2 class="section-title">Acquisition Inquiry</h2>
+        <div class="content-block">
+            <p>To acquire an original piece, arrange a private viewing, or discuss a custom commission, please submit your details below. Alternatively, you may connect with the studio directly via <a href="https://instagram.com/remo_art19" style="color: var(--text-color); font-weight: bold;">Instagram @remo_art19</a>.</p>
+        </div>
+
+        <form action="coming-soon.html" method="GET" style="background: #fff; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.02);">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email address">
+            </div>
+
+            <div class="form-group">
+                <label for="piece">Artwork of Interest</label>
+                <select id="piece" name="piece">
+                    <option value="general">General Inquiry / Not Sure Yet</option>
+                    <option value="ocean-dreams">Ocean Dreams</option>
+                    <option value="midnight-fluidity">Midnight Fluidity</option>
+                    <option value="vibrant-chaos">Vibrant Chaos</option>
+                    <option value="amethyst-rose">Amethyst & Rose</option>
+                    <option value="sapphire-bloom">Sapphire Bloom</option>
+                    <option value="divine-calligraphy">Divine Calligraphy Diptych</option>
+                    <option value="custom">Request Custom Commission</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message & Delivery Location</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Please provide your city/country for a shipping estimate, and any questions you have regarding the piece..."></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%;">Submit Inquiry</button>
+        </form>
+    </section>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const piece = urlParams.get('piece');
+        if(piece) {
+            const select = document.getElementById('piece');
+            for(let i = 0; i < select.options.length; i++) {
+                if(select.options[i].text.includes(piece)) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
+        }
+    </script>
+</body>
+</html>

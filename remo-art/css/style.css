@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+    --bg-color: #faf9f6; /* Soft gallery white */
+    --text-color: #1a1a1a;
+    --accent-color: #8b7355; /* Sophisticated warm bronze/gold */
+    --border-color: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Lato', sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
+
+/* Navigation */
+header {
+    background-color: var(--bg-color);
+    padding: 2rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: opacity 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.5;
+}
+
+/* Hero Section (Upgraded Split Layout) */
+.hero-split {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    min-height: 75vh;
+    padding: 40px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    color: var(--text-color);
+    line-height: 1.1;
+}
+
+.hero-text p {
+    font-size: 1.15rem;
+    max-width: 500px;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.btn-group {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1); /* Soft gallery drop shadow */
+}
+
+/* Full Width Image Break */
+.image-break {
+    width: 100%;
+    height: 450px;
+    margin: 80px 0;
+}
+
+.image-break img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+    border: 1px solid var(--text-color);
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.btn-outline:hover {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+}
+
+/* General Layout */
+.container {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+}
+
+.content-block {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px auto;
+}
+
+.content-block p {
+    margin-bottom: 25px;
+    color: #444;
+    font-size: 1.1rem;
+}
+
+/* High-End Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 60px 40px;
+}
+
+.art-card {
+    text-align: center;
+}
+
+.art-image-wrapper {
+    overflow: hidden;
+    margin-bottom: 25px;
+    background-color: #fff;
+    padding: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* Soft gallery lighting shadow */
+    transition: transform 0.4s ease;
+}
+
+.art-image-wrapper:hover {
+    transform: scale(1.02);
+}
+
+.art-image-wrapper img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.art-info h3 {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+}
+
+.art-info .medium {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 5px;
+    font-style: italic;
+}
+
+.art-info .price {
+    font-size: 1.1rem;
+    color: var(--text-color);
+    margin: 15px 0;
+    display: block;
+    letter-spacing: 1px;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.form-group input, .form-group textarea, .form-group select {
+    width: 100%;
+    padding: 15px;
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    font-family: 'Lato', sans-serif;
+    font-size: 1rem;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: var(--text-color);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 60px 20px;
+    border-top: 1px solid var(--border-color);
+    margin-top: 50px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.social-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+/* Mobile Responsiveness for Home Page */
+@media (max-width: 900px) {
+    .hero-split {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 60px;
+    }
+    
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text p {
+        margin: 0 auto 30px auto;
+    }
+
+    .btn-group {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        height: 400px;
+    }
+}
+/* =========================================
+   ENHANCED MOBILE POLISH (Phones & Tablets)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Center and stack the navigation */
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Shrink massive text for small screens */
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    /* Adjust image heights so they don't take up the whole scroll */
+    .hero-image img {
+        height: 350px;
+    }
+
+    .image-break {
+        height: 250px;
+        margin: 40px 0;
+    }
+
+    /* Force the gallery into a single, neat column */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    /* Make buttons full-width for easy thumb tapping */
+    .btn-group {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    /* Reduce breathing room slightly so it fits the screen */
+    .container {
+        padding: 50px 20px;
+    }
+}
